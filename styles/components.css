@@ -175,6 +175,13 @@
   .project-shot { width: 150px; height: 150px; justify-self: center; }
 }
 
+/* Store buttons. Garmin asks not to alter the badge: no filters, no cropping. */
+.store-links { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; margin: 0 0 1.25rem; padding: 0; list-style: none; }
+.store-links a { display: block; text-decoration: none; }
+.store-links img { display: block; width: 170px; height: auto; }
+.store-name { display: block; margin-bottom: 0.35rem; font-size: 0.92rem; font-weight: 600; }
+.store-links a:hover .store-name { text-decoration: underline; }
+
 /* Contact */
 .contact-text p { color: var(--text-muted); }
 .link-arrow { font-weight: 600; display: inline-block; }
