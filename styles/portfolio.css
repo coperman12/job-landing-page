@@ -14,6 +14,7 @@
 .case-violet { --c: var(--primary); --c-text: var(--primary-strong); }
 .case-coral { --c: var(--coral); --c-text: var(--coral-text); }
 .case-sky { --c: var(--sky); --c-text: var(--sky-text); }
+.case-mint { --c: var(--mint); --c-text: var(--mint-text); }
 
 .case {
   display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center;

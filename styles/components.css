@@ -170,6 +170,9 @@
 .project-body h3 { margin-bottom: 0.15rem; }
 .project-body > p:not(.muted) { color: var(--text-muted); }
 .project .chips { margin-bottom: 1.25rem; }
+.project + .project { margin-top: 1.5rem; }
+.project-legends { --c: var(--mint); }
+.project-links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.75rem; margin: 0; }
 @media (max-width: 640px) {
   .project { grid-template-columns: 1fr; }
   .project-shot { width: 150px; height: 150px; justify-self: center; }

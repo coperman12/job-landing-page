@@ -103,6 +103,7 @@
             <li><a href="#landing" data-i18n="pf.jump.landing">Job-search site</a></li>
             <li><a href="#garmin" data-i18n="pf.jump.garmin">Garmin watch faces</a></li>
             <li><a href="#repoask" data-i18n="pf.jump.repoask">RepoAsk</a></li>
+            <li><a href="#legends" data-i18n="pf.jump.legends">The Legends Circle</a></li>
           </ul>
         </div>
       </div>
@@ -197,6 +198,35 @@
           <figure class="case-media reveal" data-delay="120">
             <img class="case-shot" src="/images/pf-repoask.jpg" data-i18n-attr="alt:pf.repoask.alt" alt="RepoAsk answering a question about a repository, with the cited code sources listed below the answer" width="1200" height="937" loading="lazy">
             <figcaption class="muted" data-i18n="pf.repoask.cap">An answer served from the cache, with the cited sources and related questions.</figcaption>
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. The Legends Circle -->
+    <section class="section case-section" id="legends">
+      <div class="container">
+        <article class="case case-flip case-mint">
+          <div class="case-body reveal">
+            <p class="case-num mono">04</p>
+            <h2 data-i18n="pf.legends.title">The Legends Circle, a members club for football fans</h2>
+            <p class="muted" data-i18n="pf.legends.meta">Full stack · .NET 10 · 2026 · live demo</p>
+            <p class="case-sum" data-i18n="pf.legends.sum">A members club where fans meet football legends: experiences with a waiting list, a directory of 100 players, partner benefits and a foundation that takes donations. English and Hebrew (RTL), with a public demo you can enter as a member or as an admin.</p>
+            <ul class="case-points">
+              <li data-i18n="pf.legends.p1">A hand-written data layer: Dapper with parameterized SQL over MySQL 8.4, stored procedures with row locks for bookings and payments, and DbUp migrations. No ORM.</li>
+              <li data-i18n="pf.legends.p2">ASP.NET Core Identity on my own Dapper stores: email confirmation, lockout and password reset, plus an admin area with an audit log.</li>
+              <li data-i18n="pf.legends.p3">Donations through Stripe Checkout in test mode. A payment counts only when Stripe confirms it, and a double confirmation still gives one receipt.</li>
+              <li data-i18n="pf.legends.p4">Anyone can open the demo as an admin, so demo admins see only demo data. The limit is enforced in SQL and covered by tests, and the demo resets every night.</li>
+              <li data-i18n="pf.legends.p5">Docker Compose behind Traefik on my VPS, nightly database backups, GitHub Actions CI and 171 automated tests, some against a real MySQL in Testcontainers.</li>
+            </ul>
+            <ul class="chips"><li>.NET 10</li><li>ASP.NET Core</li><li>Razor Pages</li><li>MySQL</li><li>Dapper</li><li>Stripe</li><li>Docker</li><li>xUnit</li></ul>
+            <p class="case-links">
+              <a class="link-arrow" href="https://legends.copermans.tech" target="_blank" rel="noopener" data-i18n="pf.legends.link">Open the live demo</a>
+              <a class="link-arrow" href="https://github.com/coperman12/legends-circle" target="_blank" rel="noopener" data-i18n="pf.legends.link2">Source code on GitHub</a>
+            </p>
+          </div>
+          <figure class="case-media reveal" data-delay="120">
+            <img class="case-shot" src="/images/pf-legends.jpg" data-i18n-attr="alt:pf.legends.alt" alt="The home page of The Legends Circle, a dark green hero with the title Where fans meet the legends" width="1200" height="716" loading="lazy">
           </figure>
         </article>
       </div>
